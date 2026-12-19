@@ -1,0 +1,15 @@
+{
+  "name": "feelkit-example",
+  "emitLegacyScripts": false,
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "FeelKit": {
+        "$path": "../../src",
+        "PropertySuite": { "$path": "../../tests/PropertySuite.luau" },
+        "FrameRateSuite": { "$path": "../../tests/FrameRateSuite.luau" },
+        "StudioSmokeTest": { "$path": "StudioSmokeTest.client.luau" }
+      }
+    }
+  }
+}

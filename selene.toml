@@ -1,0 +1,7 @@
+std = "roblox"
+
+[lints]
+# The test suites pack short related statements on one line and reuse `self`
+# inside closures on purpose; these are style choices, not defects.
+multiple_statements = "allow"
+shadowing = "allow"

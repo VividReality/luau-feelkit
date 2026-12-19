@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Installs the tools pinned in rokit.toml (lune, rojo, selene)
+      - uses: CompeyDev/setup-rokit@v0.1.2
+
+      - name: Lint
+        run: selene src tests examples tools
+
+      - name: Property tests (25 properties x 1000 cases)
+        run: lune run tests/run_tests 4242 1000
+
+      - name: Frame-rate tests
+        run: lune run tests/run_framerate
+
+      - name: Roblox example under stand-ins
+        run: lune run tests/run_example_standin
+
+      - name: Mutation check (every planted bug must be caught)
+        run: python3 tools/mutation_check.py
+
+      - name: Build the example place
+        run: rojo build examples/roblox/example.project.json -o build/feelkit-example.rbxl

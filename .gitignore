@@ -1,0 +1,8 @@
+build/
+*.rbxl
+*.rbxlx
+*.rbxm
+__pycache__/
+*.pyc
+sourcemap.json
+.vscode/
