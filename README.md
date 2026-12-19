@@ -1,5 +1,7 @@
 # luau-feelkit
 
+[![CI](https://github.com/VividReality/luau-feelkit/actions/workflows/ci.yml/badge.svg)](https://github.com/VividReality/luau-feelkit/actions/workflows/ci.yml)
+
 Small, engine-independent Luau modules for game feel: a closed-form damped
 spring, easing curves, trauma-based camera shake, hit-stop (time-scale
 scheduling), volume-preserving squash and stretch, and a camera rig that
@@ -184,8 +186,7 @@ docs/curves.png
   output on any Luau runtime. It has not been compared for look against other
   shake implementations.
 - No package manager release (Wally or similar).
-- The CI workflow has not run yet; it becomes meaningful once the repository is
-  pushed.
+- CI runs on Ubuntu only; the Windows numbers above are from local runs.
 
 ## Future improvements
 
