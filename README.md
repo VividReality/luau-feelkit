@@ -198,8 +198,8 @@ docs/curves.png
 
 The code was largely written by AI agents (Claude Code) under my direction. I
 set the scope, specified the behaviour and the tests I wanted (frame-rate
-independence, exact rest, planted-bug checks), reviewed the output, ran the
-tests and rejected changes that did not meet the spec. The test numbers in this
+independence, exact rest, planted-bug checks), reviewed the output and the
+test results, and rejected changes that did not meet the spec. The test numbers in this
 README come from runs on my machine (Windows 11).
 
 ## License
